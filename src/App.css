@@ -1,0 +1,37 @@
+
+
+.container {
+  border: 2px solid ,rgb(55, 8, 210);
+  width: 200px;
+  height: 100px;
+  margin: 20px;
+  border-radius: 3px;
+  justify-items: center;
+  padding: 10px;
+  border-radius: 10px;
+}
+.email{
+  margin-bottom: 4px;
+}
+button:hover{
+ color: red ;
+ border-color: rgba(89, 0, 255, 0.864);
+}
+li{
+  list-style: none;
+}
+/* .container1{
+display :flex;
+justify-content: space-between;
+margin-right: 30px;
+margin-left: 30px;
+position: sticky;
+}
+ */
+
+
+ul{
+display :flex;
+gap:10px
+
+}
